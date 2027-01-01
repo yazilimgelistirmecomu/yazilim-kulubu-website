@@ -1,9 +1,14 @@
 node_modules
+dist
 
 # Local environment configuration must never be committed.
 .env
 .env.*
 !.env.example
 
-node_modules
-dist
+# OS & platform artifacts
+desktop.ini
+.DS_Store
+Thumbs.db
+.vercel/
+*.log
