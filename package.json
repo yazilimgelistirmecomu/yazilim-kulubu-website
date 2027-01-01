@@ -1,11 +1,12 @@
 {
-  "name": "@figma/my-make-file",
+  "name": "yazilim-kulubu-website",
   "private": true,
   "version": "0.0.1",
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "dev": "vite"
+    "dev": "vite",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
